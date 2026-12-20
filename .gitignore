@@ -7,3 +7,9 @@
 /build
 /captures
 .externalNativeBuild
+*.jks
+*.keystore
+*.pem
+*.p12
+*password*.txt
+*парол*.txt

@@ -12,7 +12,6 @@
         android:orientation="vertical"
         android:weightSum="1"
         android:layout_alignParentTop="true"
-        android:layout_toEndOf="@+id/empty_view"
         android:layout_alignParentStart="true">
 
         <TextView
@@ -60,8 +59,8 @@
 
     <TextView
         android:id="@+id/empty_view"
-        android:layout_width="40dp"
-        android:layout_height="40dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
         android:layout_alignParentBottom="true"
         android:layout_alignParentEnd="true"
         android:layout_alignParentStart="true"

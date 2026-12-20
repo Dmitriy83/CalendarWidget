@@ -3,17 +3,23 @@ package com.rightdirection.calendarwidget.POJOs;
 import android.os.Parcel;
 import android.os.Parcelable;
 
-public class CalendarEvent implements Parcelable{
+public class CalendarEvent implements Parcelable {
     private final long startTime;
     private final long endTime;
     private final String title;
     private final long id;
+    private final boolean allDay;
 
     public CalendarEvent(long startTime, long endTime, String title, long id) {
+        this(startTime, endTime, title, id, false);
+    }
+
+    public CalendarEvent(long startTime, long endTime, String title, long id, boolean allDay) {
         this.startTime = startTime;
         this.endTime = endTime;
         this.title = title;
         this.id = id;
+        this.allDay = allDay;
     }
 
     private CalendarEvent(Parcel in) {
@@ -21,6 +27,7 @@ public class CalendarEvent implements Parcelable{
         endTime = in.readLong();
         title = in.readString();
         id = in.readLong();
+        allDay = in.readByte() != 0;
     }
 
     @SuppressWarnings("unused")
@@ -52,6 +59,10 @@ public class CalendarEvent implements Parcelable{
         return id;
     }
 
+    public boolean isAllDay() {
+        return allDay;
+    }
+
     @Override
     public int describeContents() {
         return 0;
@@ -63,5 +74,6 @@ public class CalendarEvent implements Parcelable{
         dest.writeLong(endTime);
         dest.writeString(title);
         dest.writeLong(id);
+        dest.writeByte((byte) (allDay ? 1 : 0));
     }
 }

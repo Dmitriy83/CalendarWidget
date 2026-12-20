@@ -1,4 +1,4 @@
-# Privacy Policy for Just mini calendar widjet
+# Privacy Policy for Just mini calendar widget
 
 **Effective date:** December 20, 2026  
 **Application:** Just mini calendar widjet (`com.rightdirection.calendarwidget`)  
@@ -15,25 +15,18 @@ The App requests permission to read your device calendar (`READ_CALENDAR`) solel
 - Your calendar data is accessed and processed **strictly locally on your device**.
 - The App does **not** collect, transmit, store on external servers, or share your calendar events with the developer or any third parties.
 
-## 3. Automatically Collected Technical Data
+## 3. Data Collection and Network Access
 
-The App does not require user accounts, registration, or login.
-
-To monitor app stability and performance, the App uses Google Firebase services (Firebase Analytics, Firebase Crash Reporting, Firebase Performance Monitoring), which may automatically collect:
-- **App info and performance:** crash logs and diagnostics;
-- **Device or other IDs:** technical device/app instance identifiers.
-
-These data are used strictly for analytics, diagnosing crashes, and improving app performance. All data transmitted by these services is encrypted in transit (HTTPS). The developer does not sell user data or share it with third parties for advertising.
-
-For details on how Google processes Firebase data, see [Google Privacy Policy](https://policies.google.com/privacy).
+- **Version 1.20 and later:** The App operates **100% offline**. It does not request `INTERNET` permission, does not include Firebase or any other third-party analytics, advertising, or crash-reporting SDKs, and does **not** collect or share any personal or technical data.
+- **Legacy versions (1.10 and earlier):** Previous releases included Google Firebase services (Firebase Analytics, Firebase Crash Reporting, Firebase Performance Monitoring) for crash diagnostics and stability monitoring. All Firebase SDKs have been completely removed starting from version 1.20.
 
 ## 4. Data Retention and Deletion
 
-The App does not create or maintain user accounts and does not store personal user data on developer-controlled servers. Uninstalling the App stops all local access to calendar data and stops any further technical telemetry from the device.
+The App does not create user accounts and does not store personal user data on developer-controlled servers. Widget appearance settings are stored locally on your device and are automatically removed when you delete the widget or uninstall the App.
 
 ## 5. Children's Privacy
 
-The App does not knowingly collect personal information from children.
+The App does not collect personal information from children or any other users.
 
 ## 6. Changes to This Policy
 
@@ -45,7 +38,7 @@ If you have any questions about this Privacy Policy, please contact: **d.zhihare
 
 ---
 
-# Политика конфиденциальности приложения Just mini calendar widjet
+# Политика конфиденциальности приложения Just mini calendar widget
 
 **Дата вступления в силу:** 20 декабря 2026 г.  
 **Приложение:** Just mini calendar widjet (`com.rightdirection.calendarwidget`)  
@@ -62,25 +55,18 @@ If you have any questions about this Privacy Policy, please contact: **d.zhihare
 - Данные календаря читаются и обрабатываются **только локально на устройстве пользователя**.
 - Приложение **не собирает**, **не отправляет** на внешние серверы и **не передает** третьим лицам содержимое вашего календаря.
 
-## 3. Технические данные
+## 3. Сбор данных и доступ к сети
 
-Приложение не требует создания аккаунта или входа в систему.
-
-Для отслеживания стабильности и производительности в Приложении используются сервисы Google Firebase (Firebase Analytics, Firebase Crash Reporting, Firebase Performance Monitoring), которые могут автоматически собирать следующие технические данные:
-- **Сведения о приложении и данные о его работе:** отчеты об ошибках и диагностика;
-- **Идентификаторы устройства или другие идентификаторы:** технические идентификаторы экземпляра приложения/устройства.
-
-Эти данные используются исключительно в целях аналитики, выявления сбоев и улучшения работы Приложения. Все передаваемые данные шифруются при передаче (HTTPS). Разработчик не продает данные пользователей и не передает их третьим лицам для рекламы.
-
-Подробнее об обработке данных Google можно узнать в [Политике конфиденциальности Google](https://policies.google.com/privacy).
+- **Версия 1.20 и выше:** Приложение работает **полностью офлайн**. Оно не запрашивает разрешение `INTERNET`, не содержит Firebase или каких-либо сторонних SDK аналитики, рекламы или телеметрии, а также **не собирает и не передает** никакие персональные или технические данные.
+- **Устаревшие версии (1.10 и ниже):** В прошлых версиях использовались сервисы Google Firebase (Firebase Analytics, Firebase Crash Reporting, Firebase Performance Monitoring) для диагностики сбоев и стабильности работы. Начиная с версии 1.20, все SDK Firebase полностью удалены из Приложения.
 
 ## 4. Хранение и удаление данных
 
-Приложение не создает учетные записи пользователей и не хранит персональные данные на серверах разработчика. Удаление Приложения с устройства прекращает локальный доступ к календарю и отправку любых технических данных.
+Приложение не создает учетные записи пользователей и не хранит персональные данные на серверах разработчика. Настройки внешнего вида виджета хранятся только локально на устройстве и автоматически удаляются при удалении виджета или Приложения.
 
 ## 5. Конфиденциальность детей
 
-Приложение не собирает осознанно персональные данные детей.
+Приложение не собирает персональные данные детей или любых других пользователей.
 
 ## 6. Изменения в Политике
 
